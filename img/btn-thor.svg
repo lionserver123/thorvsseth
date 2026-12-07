@@ -1,0 +1,210 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" version="1.1" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 280 76">
+  <!-- Generator: Adobe Illustrator 31.1.0, SVG Export Plug-In . SVG Version: 2.1.5 Build 127)  -->
+  <defs>
+    <linearGradient id="linear-gradient" x1="5.35" y1="5.38" x2="8.38" y2="7.93" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#4c6e9c"/>
+      <stop offset="1" stop-color="#ccd8eb"/>
+    </linearGradient>
+    <linearGradient id="linear-gradient1" x1="7.22" y1="7.22" x2="10.48" y2="9.96" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#34527a"/>
+      <stop offset="1" stop-color="#526f9e"/>
+    </linearGradient>
+    <linearGradient id="linear-gradient2" x1="140" y1="2.51" x2="140" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#e6f0ff"/>
+      <stop offset="1" stop-color="#99b2d6"/>
+    </linearGradient>
+    <linearGradient id="linear-gradient3" x1="140" y1="5.53" x2="140" y2="2.51" xlink:href="#linear-gradient1"/>
+    <linearGradient id="linear-gradient4" x1="2.54" y1="38" x2="5.59" y2="38" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#7388ab"/>
+      <stop offset="1" stop-color="#34527a"/>
+    </linearGradient>
+    <linearGradient id="linear-gradient5" x1="0" y1="38" x2="2.54" y2="38" xlink:href="#linear-gradient"/>
+    <linearGradient id="linear-gradient6" x1="7.22" y1="68.78" x2="10.48" y2="66.04" xlink:href="#linear-gradient4"/>
+    <linearGradient id="linear-gradient7" x1="5.35" y1="70.62" x2="8.38" y2="68.07" xlink:href="#linear-gradient1"/>
+    <linearGradient id="linear-gradient8" x1="140" y1="73.49" x2="140" y2="70.47" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#abc3e6"/>
+      <stop offset="1" stop-color="#5f779c"/>
+    </linearGradient>
+    <linearGradient id="linear-gradient9" x1="140" y1="76" x2="140" y2="73.49" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#233752"/>
+      <stop offset="1" stop-color="#4b648a"/>
+    </linearGradient>
+    <linearGradient id="linear-gradient10" x1="272.65" y1="68.8" x2="270.01" y2="65.65" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#ccd8eb"/>
+      <stop offset="1" stop-color="#4c6e9c"/>
+    </linearGradient>
+    <linearGradient id="linear-gradient11" x1="274.5" y1="70.65" x2="272.06" y2="67.73" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#34527a"/>
+      <stop offset="1" stop-color="#7388ab"/>
+    </linearGradient>
+    <linearGradient id="linear-gradient12" x1="274.41" y1="38" x2="277.46" y2="38" xlink:href="#linear-gradient"/>
+    <linearGradient id="linear-gradient13" x1="277.46" y1="38" x2="280" y2="38" xlink:href="#linear-gradient4"/>
+    <linearGradient id="linear-gradient14" x1="272.65" y1="7.2" x2="270.01" y2="10.35" xlink:href="#linear-gradient4"/>
+    <linearGradient id="linear-gradient15" x1="274.5" y1="5.35" x2="272.06" y2="8.27" xlink:href="#linear-gradient11"/>
+    <linearGradient id="_未命名漸層_1053" data-name="未命名漸層 1053" x1="140" y1="70.47" x2="140" y2="5.53" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#15aeff"/>
+      <stop offset=".53" stop-color="#0061be"/>
+      <stop offset=".69" stop-color="#0555bf"/>
+      <stop offset=".97" stop-color="#1438c1"/>
+      <stop offset="1" stop-color="#1635c2"/>
+    </linearGradient>
+    <linearGradient id="_新增漸層色票_1" data-name="新增漸層色票 1" x1="5.59" y1="38" x2="13.72" y2="38" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#4472ad"/>
+      <stop offset="1" stop-color="#3e5c8b"/>
+    </linearGradient>
+    <linearGradient id="_新增漸層色票_11" data-name="新增漸層色票 1" x1="9.5" y1="66.54" x2="14.92" y2="61.99" xlink:href="#_新增漸層色票_1"/>
+    <linearGradient id="_未命名漸層_1048" data-name="未命名漸層 1048" x1="140" y1="13.58" x2="140" y2="5.53" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#bcd3ef"/>
+      <stop offset="1" stop-color="#72b4e0"/>
+    </linearGradient>
+    <linearGradient id="_新增漸層色票_12" data-name="新增漸層色票 1" x1="266.28" x2="274.41" xlink:href="#_新增漸層色票_1"/>
+    <linearGradient id="_新增漸層色票_13" data-name="新增漸層色票 1" x1="270.43" y1="66.59" x2="264.79" y2="59.87" xlink:href="#_新增漸層色票_1"/>
+    <radialGradient id="radial-gradient" cx="11.85" cy="60.78" fx="11.85" fy="60.78" r="23.2" gradientTransform="translate(3 1.23) scale(.98)" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#c5e9ff"/>
+      <stop offset="1" stop-color="#282c38"/>
+    </radialGradient>
+    <linearGradient id="linear-gradient16" x1="34.97" y1="74.09" x2="39.89" y2="74.09" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#4b648a"/>
+      <stop offset="1" stop-color="#233752"/>
+    </linearGradient>
+    <linearGradient id="linear-gradient17" x1="39.2" y1="74.09" x2="41.62" y2="74.09" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#5f779c"/>
+      <stop offset="1" stop-color="#abc3e6"/>
+    </linearGradient>
+    <linearGradient id="linear-gradient18" x1="225.33" y1="74.92" x2="227.01" y2="74.92" xlink:href="#linear-gradient16"/>
+    <linearGradient id="linear-gradient19" x1="226.49" y1="74.92" x2="228.96" y2="74.92" xlink:href="#linear-gradient17"/>
+    <radialGradient id="radial-gradient1" cx="14.4" cy=".8" fx="14.4" fy=".8" r="77.43" gradientTransform="translate(3 1.23) scale(.98)" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#d4e5ff"/>
+      <stop offset="1" stop-color="#000"/>
+    </radialGradient>
+    <radialGradient id="radial-gradient2" cx="272.67" cy="-2.16" fx="272.67" fy="-2.16" r="95.56" xlink:href="#radial-gradient1"/>
+    <radialGradient id="radial-gradient3" cx="13.99" cy="77.67" fx="13.99" fy="77.67" r="66.63" xlink:href="#radial-gradient1"/>
+    <radialGradient id="radial-gradient4" cx="270.45" cy="74.96" fx="270.45" fy="74.96" r="80.69" xlink:href="#radial-gradient1"/>
+    <radialGradient id="radial-gradient5" cx="42.4" cy="13.18" fx="42.4" fy="13.18" r="34.39" xlink:href="#radial-gradient"/>
+    <clipPath id="clippath">
+      <polygon points="12.93 2.51 267.07 2.51 268.12 0 224.45 0 221.93 .9 220.22 0 112.26 0 109.04 .5 106.84 0 11.88 0 12.93 2.51 12.93 2.51" style="clip-rule: evenodd; fill: none;"/>
+    </clipPath>
+    <linearGradient id="linear-gradient20" x1="106.84" y1="1.52" x2="109.04" y2="1.52" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#526f9e"/>
+      <stop offset="1" stop-color="#34527a"/>
+    </linearGradient>
+    <linearGradient id="linear-gradient21" x1="107.1" y1="1.52" x2="112.26" y2="1.52" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#99b2d6"/>
+      <stop offset="1" stop-color="#e6f0ff"/>
+    </linearGradient>
+    <radialGradient id="radial-gradient6" cx="16.4" cy="10.97" fx="16.4" fy="10.97" r="24.38" xlink:href="#radial-gradient"/>
+    <radialGradient id="radial-gradient7" cx="16.8" cy="61.33" fx="16.8" fy="61.33" r="26.06" xlink:href="#radial-gradient"/>
+    <radialGradient id="radial-gradient8" cx="246.7" cy="1.72" fx="246.7" fy="1.72" r="154.87" xlink:href="#radial-gradient"/>
+    <radialGradient id="radial-gradient9" cx="271.32" cy="58.89" fx="271.32" fy="58.89" r="29.47" xlink:href="#radial-gradient"/>
+    <radialGradient id="radial-gradient10" cx="266.36" cy="63.89" fx="266.36" fy="63.89" r="27.86" xlink:href="#radial-gradient"/>
+    <radialGradient id="radial-gradient11" cx="10.28" cy="13.32" fx="10.28" fy="13.32" r="32.39" xlink:href="#radial-gradient"/>
+    <radialGradient id="radial-gradient12" cx="101.29" cy="11.93" fx="101.29" fy="11.93" r="11.7" gradientTransform="translate(3 1.23) scale(.98)" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#a5dafa"/>
+      <stop offset="1" stop-color="#5ea1db"/>
+    </radialGradient>
+    <radialGradient id="radial-gradient13" cx="106.89" cy="13.53" fx="106.89" fy="13.53" r="19.33" xlink:href="#radial-gradient"/>
+    <radialGradient id="radial-gradient14" cx="78.97" cy="9.7" fx="78.97" fy="9.7" r="12.48" xlink:href="#radial-gradient12"/>
+    <radialGradient id="radial-gradient15" cx="80.23" cy="14.01" fx="80.23" fy="14.01" r="17.11" xlink:href="#radial-gradient"/>
+    <radialGradient id="radial-gradient16" cx="22.41" cy="25.99" fx="22.41" fy="25.99" r="28.1" xlink:href="#radial-gradient12"/>
+    <radialGradient id="radial-gradient17" cx="35.67" cy="35.02" fx="35.67" fy="35.02" r="51.9" gradientTransform="translate(3 1.23) scale(.98)" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#63c8ff"/>
+      <stop offset="1" stop-color="#000"/>
+    </radialGradient>
+    <radialGradient id="radial-gradient18" cx="41.51" cy="71.33" fx="41.51" fy="71.33" r="19.77" xlink:href="#radial-gradient"/>
+    <radialGradient id="radial-gradient19" cx="44.17" cy="48.21" fx="44.17" fy="48.21" r="55.68" xlink:href="#radial-gradient"/>
+    <radialGradient id="radial-gradient20" cx="42.02" cy="57.35" fx="42.02" fy="57.35" r="15.72" xlink:href="#radial-gradient12"/>
+    <radialGradient id="radial-gradient21" cx="184.39" cy="59.41" fx="184.39" fy="59.41" r="12.97" xlink:href="#radial-gradient12"/>
+    <radialGradient id="radial-gradient22" cx="184.28" cy="74.3" fx="184.28" fy="74.3" r="17.12" xlink:href="#radial-gradient"/>
+    <radialGradient id="radial-gradient23" cx="155.29" cy="49.59" fx="155.29" fy="49.59" r="49.06" xlink:href="#radial-gradient"/>
+    <radialGradient id="radial-gradient24" cx="255.36" cy="56.64" fx="255.36" fy="56.64" r="43.89" xlink:href="#radial-gradient"/>
+    <radialGradient id="radial-gradient25" cx="245.72" cy="49.78" fx="245.72" fy="49.78" r="28.95" xlink:href="#radial-gradient12"/>
+    <radialGradient id="radial-gradient26" cx="264.9" cy="25.27" fx="264.9" fy="25.27" r="17.01" xlink:href="#radial-gradient12"/>
+    <radialGradient id="radial-gradient27" cx="278.93" cy="32.05" fx="278.93" fy="32.05" r="26.5" xlink:href="#radial-gradient"/>
+    <clipPath id="clippath-1">
+      <polygon points="17.56 13.58 13.72 17.38 13.72 58.62 17.56 62.42 262.44 62.42 266.28 58.62 266.28 17.38 262.44 13.58 17.56 13.58" style="clip-rule: evenodd; fill: none;"/>
+    </clipPath>
+    <linearGradient id="linear-gradient22" x1="220.97" y1="1.12" x2="224.45" y2="1.12" xlink:href="#linear-gradient21"/>
+    <linearGradient id="linear-gradient23" x1="220.22" y1="1.12" x2="221.93" y2="1.12" xlink:href="#linear-gradient20"/>
+    <image id="image" width="174" height="13" xlink:href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAK4AAAANCAYAAAAwhFWuAAAACXBIWXMAAAsSAAALEgHS3X78AAADUElEQVRoge1Z7VLbMBBcf4RAC22flwfgcds/ZQoktvvDvvF6vbLlBEo6sDMaSae7kxyvTqe4wCdeFw9deYZ1Z6X3hZd/YBTvvYBVPHS5a3R6a7Y5vquN+uo/bEoAxwVf0W83+O+k3YncEV5tRvxHG+TtieuJV5h2h/7lcp9Rr/hRsH4h9Zr+a6FGT3z17Qj3lPBxhSkRW0zJ3Ri/Sv6Uvq4pNRY++Pd71w1wHnHzSRltF2XiaNUjtjI60T+if6Hhs6UxN/edkbk+y3KIfC3rLagoCSojcwTm0pJNKzYcvSE6v81YbIA2UXNhf24zhMwRPXVijH5fgdjbiTsnq0YzV7t2aca0Zh21Y2JHqaldJuojgK+DfQXgZfDzwzwTAOxkfoeYu5IS0bED8GxsGqQJg0F2EPlheAaWHzAnetQcSY+YE/EZGjH9JmKdRvScjfpS/z1OJPE6cU+PqgXmpIu6kn68eGfn/Fwb+530S4xRucRI3C+kd2XWrX5uyAdviruhVrJy6dCTpVkov+ChUTMibJAmNlw76Gpe+0f6sQmUVE9YJ2CKyHwyqJ7r63oAJXUmkdePw/uiE/KeQ9pUvxRZKlq6SBtjHY1zrgxMyYRBt8Y0r67JpsY0FSkA7DESdTe065W6pWdLvbDv6MnYUt0CuEVPziA4+2uHOYIwN+KjGdbfYhr1a0xTA6APAo3Itc3IIVa8j1R/STcL56YKru1SCZenMgmdDyWp6mjU5U0Y7bDnyFqTLIjIbYWTAWMUj/kiwtc05kjAFyxXmNg/MY1aWmqye8S4GcMP58dhcyAZSC+VGijRNdXQaKuypXrExpRhO3ED6Vw32rEQvXRpusDgqOdQSc02qeiskT1e3H5hnkDo8A9+ldBV3A71y1BuMJ4KjsQR/bmfujxFChJwhHgUuWvHWiLtiN9Viaf/XGh6oGMqd/2zLmmnE3cLfJRORWZ3SXPpxRH9kZ0D1tv6zHus52gq+0Zz6ctJEdHlhxrN9kZPozRfnCD2gQaOSHMf6ifmC4zPd1+0s2D2hn+L/Rvi5mL5Y0PuWrd8uUrppk6JFFJ3BbXrRJ4itbPJ8eMuQ1iQpfzOcWEfJy6LuJeCvK91p+qcSoA8O75MXxjZPvGJD4+/1gOLjVWbQ5EAAAAASUVORK5CYII="/>
+  </defs>
+  <g style="isolation: isolate;">
+    <g id="_圖層_1" data-name="圖層_1">
+      <g>
+        <polygon points="11.88 0 106.84 0 109.04 .5 112.26 0 220.22 0 221.93 .9 224.45 0 268.12 0 280 11.76 280 64.24 268.12 76 228.96 76 227.01 75.37 225.33 76 41.62 76 39.2 75.2 34.97 76 11.88 76 0 64.24 0 11.76 11.88 0 11.88 0" style="fill: #11417d; fill-rule: evenodd;"/>
+        <polygon points="2.54 12.8 12.93 2.51 11.88 0 0 11.76 2.54 12.8 2.54 12.8" style="fill: url(#linear-gradient); fill-rule: evenodd;"/>
+        <polygon points="12.93 2.51 2.54 12.8 5.59 14.05 14.19 5.53 12.93 2.51 12.93 2.51" style="fill: url(#linear-gradient1); fill-rule: evenodd;"/>
+        <polygon points="12.93 2.51 267.07 2.51 268.12 0 224.45 0 221.93 .9 220.22 0 112.26 0 109.04 .5 106.84 0 11.88 0 12.93 2.51 12.93 2.51" style="fill: url(#linear-gradient2); fill-rule: evenodd;"/>
+        <polygon points="267.07 2.51 12.93 2.51 14.19 5.53 265.81 5.53 267.07 2.51 267.07 2.51" style="fill: url(#linear-gradient3); fill-rule: evenodd;"/>
+        <polygon points="5.59 61.95 5.59 14.05 2.54 12.8 2.54 63.2 5.59 61.95 5.59 61.95" style="fill: url(#linear-gradient4); fill-rule: evenodd;"/>
+        <polygon points="2.54 63.2 2.54 12.8 0 11.76 0 64.24 2.54 63.2 2.54 63.2" style="fill: url(#linear-gradient5); fill-rule: evenodd;"/>
+        <polygon points="14.19 70.47 5.59 61.95 2.54 63.2 12.93 73.49 14.19 70.47 14.19 70.47" style="fill: url(#linear-gradient6); fill-rule: evenodd;"/>
+        <polygon points="12.93 73.49 2.54 63.2 0 64.24 11.88 76 12.93 73.49 12.93 73.49" style="fill: url(#linear-gradient7); fill-rule: evenodd;"/>
+        <polygon points="14.19 70.47 12.93 73.49 267.07 73.49 265.81 70.47 14.19 70.47 14.19 70.47" style="fill: url(#linear-gradient8); fill-rule: evenodd;"/>
+        <polygon points="267.07 73.49 12.93 73.49 11.88 76 34.97 76 39.2 75.2 41.62 76 225.33 76 227.01 75.37 228.96 76 268.12 76 267.07 73.49 267.07 73.49" style="fill: url(#linear-gradient9); fill-rule: evenodd;"/>
+        <polygon points="274.41 61.95 265.81 70.47 267.07 73.49 277.46 63.2 274.41 61.95 274.41 61.95" style="fill: url(#linear-gradient10); fill-rule: evenodd;"/>
+        <polygon points="277.46 63.2 267.07 73.49 268.12 76 280 64.24 277.46 63.2 277.46 63.2" style="fill: url(#linear-gradient11); fill-rule: evenodd;"/>
+        <polygon points="274.41 61.95 277.46 63.2 277.46 12.8 274.41 14.05 274.41 61.95 274.41 61.95" style="fill: url(#linear-gradient12); fill-rule: evenodd;"/>
+        <polygon points="277.46 12.8 277.46 63.2 280 64.24 280 11.76 277.46 12.8 277.46 12.8" style="fill: url(#linear-gradient13); fill-rule: evenodd;"/>
+        <polygon points="265.81 5.53 274.41 14.05 277.46 12.8 267.07 2.51 265.81 5.53 265.81 5.53" style="fill: url(#linear-gradient14); fill-rule: evenodd;"/>
+        <polygon points="267.07 2.51 277.46 12.8 280 11.76 268.12 0 267.07 2.51 267.07 2.51" style="fill: url(#linear-gradient15); fill-rule: evenodd;"/>
+        <polygon points="14.19 5.53 265.81 5.53 274.41 14.05 274.41 61.95 265.81 70.47 14.19 70.47 5.59 61.95 5.59 14.05 14.19 5.53 14.19 5.53" style="fill: #204170; fill-rule: evenodd;"/>
+        <polygon points="14.19 5.53 41.49 5.53 42.85 6.81 43.43 5.53 105.65 5.53 106.43 6.71 108.39 5.53 265.81 5.53 274.41 14.05 274.41 22.81 273.27 24.47 274.41 25.47 274.41 41.04 273.11 41.92 274.41 43.24 274.41 61.95 265.81 70.47 41.45 70.47 40.23 69.17 38.66 70.47 14.19 70.47 5.59 61.95 5.59 47.24 7.22 45.69 5.59 44.53 5.59 14.05 14.19 5.53 14.19 5.53" style="fill: url(#_未命名漸層_1053); fill-rule: evenodd;"/>
+        <polygon points="17.56 13.58 14.19 5.53 5.59 14.05 13.72 17.38 17.56 13.58 17.56 13.58" style="fill: #9ccaea; fill-rule: evenodd;"/>
+        <polygon points="13.72 58.62 13.72 17.38 5.59 14.05 5.59 44.53 7.22 45.69 5.59 47.24 5.59 61.95 13.72 58.62 13.72 58.62" style="fill: url(#_新增漸層色票_1); fill-rule: evenodd;"/>
+        <polygon points="13.72 58.62 5.59 61.95 14.19 70.47 17.56 62.42 13.72 58.62 13.72 58.62" style="fill: url(#_新增漸層色票_11); fill-rule: evenodd;"/>
+        <polygon points="17.56 62.42 14.19 70.47 38.66 70.47 40.23 69.17 41.45 70.47 265.81 70.47 262.44 62.42 17.56 62.42 17.56 62.42" style="fill: #11417d; fill-rule: evenodd;"/>
+        <polygon points="17.56 13.58 262.44 13.58 265.81 5.53 108.39 5.53 106.43 6.71 105.65 5.53 43.43 5.53 42.85 6.81 41.49 5.53 14.19 5.53 17.56 13.58 17.56 13.58" style="fill: url(#_未命名漸層_1048); fill-rule: evenodd;"/>
+        <polygon points="265.81 5.53 262.44 13.58 266.28 17.38 274.41 14.05 265.81 5.53 265.81 5.53" style="fill: #9ccaea; fill-rule: evenodd;"/>
+        <polygon points="274.41 14.05 266.28 17.38 266.28 58.62 274.41 61.95 274.41 43.24 273.11 41.92 274.41 41.04 274.41 25.47 273.27 24.47 274.41 22.81 274.41 14.05 274.41 14.05" style="fill: url(#_新增漸層色票_12); fill-rule: evenodd;"/>
+        <polygon points="274.41 61.95 266.28 58.62 262.44 62.42 265.81 70.47 274.41 61.95 274.41 61.95" style="fill: #666; fill-rule: evenodd;"/>
+        <polygon points="274.41 61.95 266.28 58.62 262.44 62.42 265.81 70.47 274.41 61.95 274.41 61.95" style="fill: url(#_新增漸層色票_13); fill-rule: evenodd;"/>
+        <path d="M15.4,60.28c-.71-.45-1.16-.72-1.99-.79-1.01-.08-5.77,1.72-7.03,2.14,1.2-.6,5.57-2.51,6.2-3.38.26-.36.39-.79.42-1.27l.72-11.13.38,11.01C14.15,58.22,14.6,59.19,15.4,60.28H15.4Z" style="fill: url(#radial-gradient); fill-rule: evenodd; mix-blend-mode: screen; opacity: .5;"/>
+        <polygon points="34.97 76 39.89 72.18 39.2 75.2 34.97 76 34.97 76" style="fill: url(#linear-gradient16); fill-rule: evenodd;"/>
+        <polygon points="41.62 76 39.2 75.2 39.89 72.18 41.62 76 41.62 76" style="fill: url(#linear-gradient17); fill-rule: evenodd;"/>
+        <polygon points="225.33 76 226.49 73.83 227.01 75.37 225.33 76 225.33 76" style="fill: url(#linear-gradient18); fill-rule: evenodd;"/>
+        <polygon points="227.01 75.37 228.96 76 226.49 73.83 227.01 75.37 227.01 75.37" style="fill: url(#linear-gradient19); fill-rule: evenodd;"/>
+        <polygon points="7.87 7.52 12.5 2.23 12.13 .62 13.08 2 100.36 2.51 13.12 2.98 7.87 7.52 7.87 7.52" style="fill: url(#radial-gradient1); fill-rule: evenodd; mix-blend-mode: screen;"/>
+        <path d="M272.13,7.52l-4.63-5.29.37-1.61-.95,1.38-45.07.27c-.45.07-.84.16-1.12.19-.1.01-.27-.05-.63-.18l-40.46.23,87.24.47L272.13,7.52H272.13Z" style="fill: url(#radial-gradient2); fill-rule: evenodd; mix-blend-mode: screen;"/>
+        <path d="M7.87,68.48l4.63,5.29-.37,1.61.95-1.38c5.69-.07,20.06-.23,24.6-.51-5.58-.46-18.53-.23-24.56-.47L7.87,68.48H7.87ZM41.32,73.49c1.16.13,2.33.33,3.5.32l55.54-.32-56.43-.3C43.07,73.18,42.11,73.29,41.32,73.49H41.32Z" style="fill: url(#radial-gradient3); fill-rule: evenodd; mix-blend-mode: screen;"/>
+        <polygon points="272.13 68.48 267.5 73.77 267.87 75.38 266.92 74 179.64 73.49 266.88 73.02 272.13 68.48 272.13 68.48" style="fill: url(#radial-gradient4); fill-rule: evenodd; mix-blend-mode: screen;"/>
+        <path d="M46.33,12.91c-1.18-.02-2.45-3.06-3.35-5.55q.73,3.11,1.45,6.22c-.93,1.96-2.08,4.11-3.37,6.32,1.33-2.07,3.37-5.62,5.34-5.68,1.31-.05,2.6-.07,3.92-.08.64,0,1.27-.08,1.92-.1.69-.01,1.35-.01,2.04-.04.96-.05,1.97-.05,2.94-.08,5.33-.12,10.66-.21,15.99-.34.34,0-.68-.02-.68-.02-5.84-.15-11.69-.33-17.53-.47-.51-.01-.61.05-1.08.13-.55.1-1.22-.11-1.82-.11-.09,0-.17,0-.26,0-.45.03-.57.24-1.13.26-.52.01-1.41-.06-1.91-.15-.45-.09-.47-.26-.97-.29C47.35,12.91,46.82,12.92,46.33,12.91H46.33Z" style="fill: url(#radial-gradient5); fill-rule: evenodd; mix-blend-mode: screen;"/>
+        <g style="clip-path: url(#clippath);">
+          <image width="202" height="7" transform="translate(39.39 -.98)" xlink:href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAMoAAAAHCAYAAABJE9LCAAAACXBIWXMAAAsSAAALEgHS3X78AAACR0lEQVRYhe1Xy07jQBAsx3Gy4bUItNJe9gT/xjfl43LiwI3HAiEhsWcPnsblTrfjiZYgpLQ06p5yT88YqtqTDN/Mwmya7bBskIgDQNYjR2xI+X1qb7NMjUH0S3U2jtmvE/cLcXixzCtjXRdeH+jqRj//drYL6ZKMiK3/uTwfKC/PcjRE4XWMa1IVEeeRGxg/G6qz6djCJu5L13Zs1JDYOqOMFwBnAP4COEWbrPMte1bOWKo8EVIAsOioV0Z/p/CLWLdUvoq1y1i7Ii9iWaMtRMFLB69gC/JDjPsQYm+hOJ1cE1tsaOBCYgsfKVxI9QObQvCGiOanUcciq/VsQdhE5Zw7+/U9V0reZ9utmj9Ez0R9pTggzVhYwYl5Pnf2WDr4e0fNtfOsJabs6ibpnXYRiuU9AnYRZqBi62xHxjm3dfzfziucOvilg/+h+ITiEYCxkf/LqQMA16ibR+F4jT2j/rLIuEBNDhkFgBVqMpdoujjH61hHurl0/SXaXX2OpmvfY/NrVMYz8BdC4je0xSXjSc31Wo0tjDpAI4ig/Aq2AEs153jjq5Miln10LwBAmE1ZDPraZf0eyCkeqtxM4TnaIixo7Qjbr2CC97EjinM3q8n17vxnHesmaIhfxrkmmSbfI2En8K9hK3UWkOcrmUX2PkPWixhlX75O8T4BtXgLbBJdvyPUOs5N/kqk2N6Esm8Ls6mQWP54fd7VIr4nIM71/kEsWG9/a+0Yfhf+3/ZOdaXxWMS3rjHWVco6o/5x/2mEPtjBDvaF9g9mNgEWwX0CwwAAAABJRU5ErkJggg==" style="mix-blend-mode: screen;"/>
+        </g>
+        <polygon points="106.84 0 107.1 3.04 109.04 .5 106.84 0 106.84 0" style="fill: url(#linear-gradient20); fill-rule: evenodd;"/>
+        <polygon points="109.04 .5 107.1 3.04 112.26 0 109.04 .5 109.04 .5" style="fill: url(#linear-gradient21); fill-rule: evenodd;"/>
+        <path d="M15.4,15.72c.46-.7,1.21-1.62,1.28-2.45.08-.99-1.74-5.7-2.16-6.95.6,1.18,2.53,5.51,3.41,6.13.36.26.8.4,1.28.42.61.02.83-.02,1.35.31.5.31.97.14,1.5.01.68-.15.97-.2,1.67-.18q1.25.04,2.5.08.65.02,1.31.04t1.31.05,1.25.04,1.31.04,1.31.04q1.21.04,2.43.08,1.31.04,2.62.08.66.02,1.31.04,1.08.04,2.17.07c.59.02-.39.02-.46.02q-1.32.02-2.63.05-8,.13-16,.27c-.54.01-1.01.07-1.55.05-.44,0-.84,0-1.27,0-.49.01-.94.08-1.37.21C16.99,14.47,16.21,15.13,15.4,15.72H15.4Z" style="fill: url(#radial-gradient6); fill-rule: evenodd; mix-blend-mode: screen;"/>
+        <path d="M15.64,60.52c.45.7,1.08,1.4,1.21,2.22.15.93-1.91,5.69-2.33,6.94.6-1.18,2.53-5.51,3.41-6.13.36-.26.8-.4,1.28-.42l19.96-.71-19.83-.38c-.49-.01-.94-.08-1.37-.21C16.99,61.53,16.45,61.1,15.64,60.52H15.64Z" style="fill: url(#radial-gradient7); fill-rule: evenodd; mix-blend-mode: screen; opacity: .5;"/>
+        <path d="M264.6,15.72c-.45-.7-1.21-1.62-1.28-2.45-.08-.99,1.74-5.7,2.16-6.95-.6,1.18-2.53,5.51-3.41,6.13-.36.26-.8.42-1.28.42-3.03.01-6.07,0-9.1.03-1.32.02-2.67.44-3.97.47-.69.02-1.62-.65-2.25-.69-.56-.03-.99.25-3.34.25-1.64,0-3.28.03-4.92.02-1.2,0-1.01-.86-2.46-.4-.81.26-.94.41-1.78.41-4.67.02-8.81.1-13.48.04-1.55-.02-3.42-1.06-4.62-.6-.3.12-.59.41-1.08.49-.69.12-.95.12-1.66.12-35.06.07-70.11.12-105.16.57,30.53.3,61.08.3,91.61.32,5.45,0,10.92.04,16.37,0,1.15,0,2.27.04,3.43.01.25,0,.5,0,.75,0q7.24,0,14.48,0c.56,0,1.49.2,2.07.21.57.02.62-.13,1.16-.18.4-.04,1.09-.01,1.52-.01,2.42,0,4.85-.02,7.27,0,3.35.04,6.67.01,10.02.02q2.5,0,5.01.01c.49,0,.94.08,1.37.21C263.01,14.47,263.79,15.13,264.6,15.72H264.6Z" style="fill: url(#radial-gradient8); fill-rule: evenodd; mix-blend-mode: screen;"/>
+        <path d="M264.6,60.28c.71-.45,1.16-.72,1.99-.79,1.01-.08,5.77,1.72,7.03,2.14-1.2-.6-5.57-2.51-6.2-3.38-.26-.36-.4-.79-.42-1.27l-.72-15.21-.38,15.09C265.86,58.22,265.4,59.19,264.6,60.28H264.6Z" style="fill: url(#radial-gradient9); fill-rule: evenodd; mix-blend-mode: screen; opacity: .5;"/>
+        <path d="M264.26,60.62c-.46.7-.87,1.28-.94,2.11-.07.99,1.74,5.7,2.16,6.95-.6-1.18-2.48-5.59-3.41-6.13-1.05-.61-18.06-.93-21.24-1.13,3.8-.26,18.61,0,21.26-.44C263.09,61.81,263.6,61.22,264.26,60.62H264.26Z" style="fill: url(#radial-gradient10); fill-rule: evenodd; mix-blend-mode: screen; opacity: .5;"/>
+        <path d="M15.4,15.72c-.71.45-1.16.72-1.99.79-1.01.08-5.77-1.72-7.03-2.14,1.2.6,5.57,2.51,6.2,3.38.26.36.4.79.42,1.27.02.55.02,1.14.05,1.69.06.71.29,1.4.4,2.12.06.42.26,1.44.09,1.81-.19.39-.35.17-.35.8,0,.38.03.79.04,1.17q.06,1.85.12,3.7.02.65.04,1.3.16,5.36.33,10.72.02-1.27.04-2.54.04-2.59.09-5.19c.05-3.11.08-6.22.15-9.32.01-.58.1-1.12.11-1.72,0-.56-.06-1.12-.05-1.69q.02-1.33.04-2.66C14.13,17.78,14.6,16.81,15.4,15.72H15.4Z" style="fill: url(#radial-gradient11); fill-rule: evenodd; mix-blend-mode: screen;"/>
+        <path d="M105.65,5.53c-.78,2.71-1.81,5.39-3.1,8.05-2.3,2.63-5.04,5.25-7.81,7.88,3.03-2.58,6.02-5.17,8.85-7.88.87-2.68,1.89-4.86,2.84-6.87L105.65,5.53H105.65Z" style="fill: url(#radial-gradient12); fill-rule: evenodd; mix-blend-mode: multiply;"/>
+        <path d="M106.43,6.71c-.95,2.01-1.97,4.19-2.84,6.87-2.83,2.71-5.82,5.3-8.85,7.88,3.48-2.78,6.86-5.32,10.36-7.88.59-2.71,1.73-5.39,3.29-8.05L106.43,6.71H106.43Z" style="fill: url(#radial-gradient13); fill-rule: evenodd; mix-blend-mode: screen;"/>
+        <path d="M78.02,13.58c-.26-1.42-.6-2.83-.94-4.25-.02,1.4-.05,2.8-.34,4.25-.64,2.39-1.67,4.62-2.89,6.93C75.49,18.6,77.18,16.38,78.02,13.58H78.02Z" style="fill: url(#radial-gradient14); fill-rule: evenodd; mix-blend-mode: multiply;"/>
+        <path d="M79.51,13.58c-1.1-1.3-1.78-2.77-2.43-4.25.34,1.42.68,2.83.94,4.25-.84,2.8-2.53,5.02-4.17,6.93C76.24,18.47,78.47,16.26,79.51,13.58H79.51Z" style="fill: url(#radial-gradient15); fill-rule: evenodd; mix-blend-mode: screen;"/>
+        <path d="M43.6,13.58c-3.9,8.06-9.45,15.78-14.82,23.17-2.67,1.76-9.4,4.59-15.06,6.79-2.21.66-5.42,1.06-8.13.99l1.63,1.16q3.25-.59,6.5-1.17c5.23-1.9,12.58-5.48,15.39-7.45,5.5-6.53,11.89-16.25,15.32-23.49q-.79-3.39-1.58-6.77l-1.36-1.28C42.55,8.14,43.35,10.8,43.6,13.58H43.6Z" style="fill: url(#radial-gradient16); fill-rule: evenodd; mix-blend-mode: multiply;"/>
+        <path d="M44.43,13.58c-3.43,7.24-9.82,16.96-15.32,23.49-2.81,1.97-10.16,5.55-15.39,7.45q-3.25.58-6.5,1.17l-1.63,1.55c2.98-1.18,6.06-1.49,8.13-1.54,5.2-2.73,10.8-5.36,16.07-7.79,5.56-8.51,11-16.17,16.3-24.33-1.29-2.14-2.31-5.03-2.66-8.05l-.58,1.28Q43.64,10.19,44.43,13.58H44.43Z" style="fill: url(#radial-gradient17); fill-rule: evenodd; mix-blend-mode: screen;"/>
+        <path d="M41.07,62.42c-.15,2.7-.29,4.07-.84,6.75l1.22,1.3c-.18-2.72.18-5.47.48-8.05.9-2.19,1.97-4.38,3.14-6.57C43.48,57.95,42.24,60.21,41.07,62.42H41.07Z" style="fill: url(#radial-gradient18); fill-rule: evenodd; mix-blend-mode: screen; opacity: .5;"/>
+        <path d="M43.97,61.94c-1.77-.02-1.1-1.05-.68-2.58q-.73,1.53-1.36,3.06c-.18,1.51-.37,3.08-.47,4.67.3-2.06.89-4.04,1.99-4.06,1.17-.02,2.36-.06,3.53-.06.42,0,.75,0,1.18-.03.54-.04.9-.1,1.45-.05.67.05,1.41,0,2.08,0,9.85-.18,19.69-.29,29.54-.43q1.17-.02,2.34-.04-5.21-.06-10.42-.12-1.94-.03-3.87-.05t-3.94-.05q-7.24-.09-14.49-.17c-.49,0-.83-.01-1.28.21-.38.18-.9.12-1.32.09-1.02-.06-1.94-.35-2.97-.37C44.84,61.95,44.4,61.95,43.97,61.94H43.97Z" style="fill: url(#radial-gradient19); fill-rule: evenodd; mix-blend-mode: screen; opacity: .5;"/>
+        <path d="M40.08,62.42c-.17,2.68-.36,5.4-1.42,8.05l1.57-1.3c.55-2.68.69-4.05.84-6.75,1.17-2.21,2.41-4.47,4-6.57C43.14,57.92,41.51,60.13,40.08,62.42H40.08Z" style="fill: url(#radial-gradient20); fill-rule: evenodd; mix-blend-mode: multiply;"/>
+        <path d="M179.68,62.42c1.73-1.62,2.52-2.64,4.18-4.04-.86,1.29-1.48,2.64-2.02,4.04-1.3,1.7-2.48,3.47-3.49,5.54C178.66,66.34,179.42,64.39,179.68,62.42H179.68Z" style="fill: url(#radial-gradient21); fill-rule: evenodd; mix-blend-mode: multiply;"/>
+        <path d="M181.84,62.42c-1.3,1.7-2.48,3.47-3.49,5.54,2.28-2.83,3.6-3.4,5.59-5.54.03-1.3.04-2.86-.08-4.04C183,59.67,182.38,61.02,181.84,62.42H181.84Z" style="fill: url(#radial-gradient22); fill-rule: evenodd; mix-blend-mode: screen; opacity: .5;"/>
+        <path d="M183.29,58.87l-2.6,1.88c-.66.47-1.35.8-2.09.97-.44.11-.9.16-1.39.17-.66,0-1.37,0-2.04.02-.82.04-1.64.18-2.44.38-.35.08-.76.19-1.1,0-.23-.14-.21-.19-.51-.29-.31-.09-.79-.05-1.12-.05q-3.28.03-6.56.06c-1,.01-2.02,0-3.01.03-.41.01-.64.01-.99.21-.42.24-1.22.07-1.68,0-.52-.1-.79-.18-1.34-.17q-1.08,0-2.17.01-3.93.04-7.87.08-1.31,0-2.62.02-4.6.04-9.19.08-.65.01-1.31.02-5.22.04-10.43.09-2.2.02-4.4.04,1.97.02,3.94.03,5.9.05,11.81.1,1.31,0,2.62.02,1.97.01,3.94.03,4.55.03,9.11.07,1.31.01,2.63.02,1.96.02,3.93.03c.5,0,.91.02,1.41.05.66.05,1.16.04,1.82,0,.67-.03,1.35-.01,2.02,0q2.59.02,5.18.04c1.27,0,2.54.02,3.81.03.51,0,1.03,0,1.54,0,.74,0,1.45.04,2.18.03q.37,0,.74,0,1.08.01,2.16.02c.44,0,.99.07,1.28.39.42.45.17,2.51.04,3.63.36-1.38.88-2.93,1.09-4.49C181.19,60.99,181.99,60.04,183.29,58.87H183.29Z" style="fill: url(#radial-gradient23); fill-rule: evenodd; mix-blend-mode: screen; opacity: .5;"/>
+        <path d="M273.11,41.92q-3.42-.69-6.83-1.39c-2.69.32-5.35.64-7.86,1.23-8.69,3.81-27.43,16.07-33.34,20.66q.64,4.02,1.28,8.05h.38c.14-2.65.18-5.37-.34-8.05,10.27-7.59,19.77-13.99,32.16-19.92,2.27-.68,5.15-1.38,7.72-1.29,2.77.49,5.46,1.22,8.13,2.03L273.11,41.92H273.11Z" style="fill: url(#radial-gradient24); fill-rule: evenodd; mix-blend-mode: screen; opacity: .5;"/>
+        <path d="M266.28,40.53q3.41.7,6.83,1.39l1.3-.88q-4.06-.31-8.13-1.3c-2.58.59-5.35.93-8.16,1.25-12.07,6.57-23.31,13.8-34.04,21.43.86,2.73,1.22,5.41,1.31,8.05h.97q-.64-4.03-1.28-8.05c5.91-4.59,24.65-16.85,33.34-20.66C260.93,41.17,263.59,40.85,266.28,40.53H266.28Z" style="fill: url(#radial-gradient25); fill-rule: evenodd; mix-blend-mode: multiply;"/>
+        <path d="M274.41,22.81c-2.37.63-5.3,1.1-8.13,1.03-3.25,1.51-6.36,2.75-10.28,3.81,3.62-.58,7.7-1.7,10.28-2.66,2.7-.37,4.3-.49,6.99-.52L274.41,22.81H274.41Z" style="fill: url(#radial-gradient26); fill-rule: evenodd; mix-blend-mode: multiply;"/>
+        <path d="M273.27,24.47c-2.69.03-4.29.15-6.99.52-2.58.96-6.66,2.08-10.28,2.66,3.54.03,7.29-.82,10.28-1.75,2.74-.49,5.54-.67,8.13-.43L273.27,24.47H273.27Z" style="fill: url(#radial-gradient27); fill-rule: evenodd; mix-blend-mode: screen;"/>
+        <g style="clip-path: url(#clippath-1);">
+          <image width="519" height="39" transform="translate(-119.61 -5.98)" xlink:href="data:image/png;base64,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" style="mix-blend-mode: screen; opacity: .35;"/>
+          <use transform="translate(-69.61 56.02)" xlink:href="#image" style="mix-blend-mode: screen; opacity: .55;"/>
+          <use transform="translate(175.39 56.02)" xlink:href="#image" style="mix-blend-mode: screen; opacity: .55;"/>
+          <image width="272" height="68" transform="translate(4.39 4.02)" xlink:href="data:image/png;base64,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" style="mix-blend-mode: screen; opacity: .5;"/>
+        </g>
+        <polygon points="221.93 .9 220.97 2.24 224.45 0 221.93 .9 221.93 .9" style="fill: url(#linear-gradient22); fill-rule: evenodd;"/>
+        <polygon points="220.22 0 220.97 2.24 221.93 .9 220.22 0 220.22 0" style="fill: url(#linear-gradient23); fill-rule: evenodd;"/>
+      </g>
+    </g>
+  </g>
+</svg>
